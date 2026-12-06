@@ -11,36 +11,57 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+Here are concise, point-by-point notes for **EX No. 4.1 – Cut Section of Solids** in [EX-No.4.1.-CUT-SECTION-OF-SOLIDS](https://github.com/Sellakumar1987/EX-No.4.1.-CUT-SECTION-OF-SOLIDS), adapted for Autodesk Fusion:
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+1. **Start a new file and open Sketch:**
+Create a new design file and click the **Create Sketch** icon.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+2. **Choose the sketching plane:**
+Select an appropriate reference plane (such as the top or front plane) for the base profile.
 
-5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+3. **Draw the 2D profile:**
+Use sketch tools (**Line, Circle, Arc, Rectangle, Polygon**, etc.) to lay out the given geometry from the input drawing.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+4. **Modify and constrain the sketch:**
+Apply editing and dimensioning tools (**Trim, Mirror, Move, Offset**, constraints) to refine the shape.
+<img width="1248" height="490" alt="image" src="https://github.com/user-attachments/assets/8605153d-327f-42e5-8fc0-54fb64da636b" />
 
-7.Use extrude option to convert 3D model from sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
 
-8.Use revolve option to convert 2D to 3D.
+6. **Inspect dimensions:**
+Use the **Inspect** tool to verify lengths, diameters, angles, and clearances against the drawing.
 
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+<img width="1236" height="554" alt="image" src="https://github.com/user-attachments/assets/59c94538-cad8-40fa-8b11-fc26a3447c4b" />
 
+
+
+8. **Finish the sketch:**
+Click **Finish Sketch** to exit sketch mode and prepare the profile for 3D modeling.
+
+
+9. **Extrude into a solid:**
+Use **Extrude** to give thickness or depth to closed 2D profiles.
+
+
+10. **Revolve rotational features:**
+Use **Revolve** around an axis for cylindrical or turned solid features.
+
+
+11. **Create and inspect the cut section:**
+Apply cutting/sectioning operations to reveal internal features, confirming the sectioned solid model matches the expected output.
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
 
 ## OUTPUT:
+
+<img width="1279" height="472" alt="image" src="https://github.com/user-attachments/assets/12a0c7ae-3d91-4591-aa6c-19c8d122079f" />
+
+
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/fcbce6d0-8b6f-410e-9ee0-09a565d482f5" />
+
 
 ## RESULT:
 
